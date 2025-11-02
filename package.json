@@ -1,0 +1,35 @@
+{
+  "name": "hr-manager-electron",
+  "version": "1.0.0",
+  "description": "سامانه مدیریت نیروی انسانی - نسخه نصبی ویندوز",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "ir.tabrizmed.hrmanager",
+    "productName": "HRManager-TUMS",
+    "files": [
+      "**/*"
+    ],
+    "directories": {
+      "buildResources": "build"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^26.0.0",
+    "electron-builder": "^24.0.0"
+  }
+}
